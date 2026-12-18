@@ -87,19 +87,23 @@ any difference larger than rounding.
 
 ## Versions
 
-The paper's runs used *lawless* 0.1.6 (commit d7e5fbf). Two runs used patched builds: the DHFR
+The paper reports *lawless* 0.1.8 (release tag `v0.1.8`), the recommended version. The runs were
+first made with 0.1.6 (commit d7e5fbf). Two used patched builds, both included in 0.1.7: the DHFR
 variants (fix `2de7723`, GP curve applied when no scale parameter can be refined) and the reporting
 of the refined Chebyshev coefficients in `gpr_vs_chebyshev` (`67b0bb3`, which affects the log only).
-Both changes are in release 0.1.7, the recommended version. See "Reproducibility check" below for
-how 0.1.7 compares with the published numbers.
+0.1.8 adds one fix, to `SDCORRECTION ... SDLAMBDA`, which no deck here uses. Its output is otherwise
+identical to 0.1.7.
 
 ### Reproducibility check
 
-With *lawless* 0.1.7 (release tag `v0.1.7`, built from source on macOS), `./reproduce.sh all` ran
-44 jobs (every run whose input is included). `./reproduce.sh compare` agreed with the published
+With *lawless* 0.1.8 (release tag `v0.1.8`, built from source on macOS) and CCP4 9 *aimless*,
+`./reproduce.sh all` ran all 48 runs: the 42 whose input is included, and the DHFR, HEWL and
+thaumatin runs (6) from the original files. `./reproduce.sh compare` agreed with the published
 values for every one of them: observations, unique reflections, completeness, multiplicity,
-⟨I/σ(I)⟩, R_pim and CC½. Merged intensities spot-checked against the paper's runs (dTIM–PGH and
-xylanase Table 1, xylanase ablation e3, CA–thio Chebyshev) are bit-identical.
+⟨I/σ(I)⟩, R_pim and CC½. The merged output of the 15 runs compared file by file with the original
+0.1.6 runs (Table 1, GPR vs Chebyshev and legacy comparison neutron runs) is bit-identical for 14.
+In the xylanase Chebyshev run the intensities differ in the last bits of the float (at most 0.004).
+Two runs of the same 0.1.8 build differ in the same way, so this is not a version difference.
 
 ## Licence and use
 
