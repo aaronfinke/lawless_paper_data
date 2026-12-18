@@ -1,0 +1,16 @@
+Ablation build for decks/ablation/xylanase_abs4_batch.inp: the secondary-beam direction s2 is
+computed from the batch wavelength instead of each observation's wavelength (AIMLESS behaviour).
+Apply to the lawless 0.1.8 source (commit e0b78a7, "Release 0.1.8") and build as usual:
+  patch -p1 < lawless-0.1.8-s2batch.patch
+
+--- a/hkl_unmerge.cpp
++++ b/hkl_unmerge.cpp
+@@ -3332,7 +3332,7 @@
+         int batchNum = this_obs.Batch();
+         std::pair<float,float> thphi =
+           CalcSecondaryBeamPolar(batchNum, this_obs.hkl_original(),
+-                                 this_obs.phi(), sPhi, this_obs.lambda());
++                                 this_obs.phi(), sPhi, -1.0);  // ABLATION: batch wavelength
+         this_obs.StoreS2(thphi.first, thphi.second);
+         for (int i=0;i<3;++i) {fsPhi[i] = sPhi[i];}  // float not double for storage
+         this_obs.StoreS(fsPhi);   // rlu

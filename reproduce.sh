@@ -10,6 +10,8 @@
 #   LAWLESS  lawless executable          [lawless]
 #   AIMLESS  CCP4 aimless executable     [aimless]   (thaumatin study only)
 #   PYTHON   python with gemmi, numpy, pandas [python3] (legacy_comparison, ablation e3, compare)
+#   LAWLESS_S2BATCH  lawless built with patches/lawless-0.1.8-s2batch.patch [unset: that run is skipped]
+#                    (ablation xylanase_abs4_batch only)
 #
 # Each run writes runs/<study>/<name>/{lawless.inp,lawless.log,merged.mtz,...}. A run whose input
 # file is missing from data/ is skipped with a message (see README.md, "Data").
@@ -17,6 +19,7 @@ set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 LAWLESS="${LAWLESS:-lawless}"
+LAWLESS_S2BATCH="${LAWLESS_S2BATCH:-}"
 AIMLESS="${AIMLESS:-aimless}"
 PYTHON="${PYTHON:-python3}"
 DATA="$HERE/data"
@@ -30,6 +33,7 @@ data_for() {
     hewl_1118*)              echo "$DATA/hewl_1118.mtz" ;;
     ca_thio*)                echo "$DATA/ca_thio.mtz" ;;
     xylanase_negzero*|xylanase_clip) echo "$DATA/xylanase_negzero.mtz" ;;
+    xylanase_s2off|xylanase_abs4*)   echo "$DATA/xylanase_umat.mtz" ;;
     xylanase*)               echo "$DATA/xylanase.mtz" ;;
     dtim_2pg*)               echo "$DATA/dtim_2pg.mtz" ;;
     dtim_pgh_clip)           echo "$DATA/dtim_pgh_negzero.mtz" ;;
@@ -64,6 +68,7 @@ run_study_decks() {   # every deck of a study, each on its own input
   for f in "$DECKS/$study"/*.inp; do
     name=$(basename "$f" .inp)
     [[ $study == ablation && $name == *_e3 ]] && continue   # merge-only, see ablation()
+    [[ $study == ablation && $name == *_batch ]] && continue  # patched build, see ablation()
     run_deck "$study" "$name" "$LAWLESS" "$(data_for "$name")"
   done
 }
@@ -115,6 +120,12 @@ legacy_comparison() {
 ablation() {
   echo "One-factor ablation (tab:ablation)"
   run_study_decks ablation
+  # Secondary-beam geometry: s2 from the batch wavelength needs the patched build.
+  if [[ -n "$LAWLESS_S2BATCH" ]]; then
+    run_deck ablation xylanase_abs4_batch "$LAWLESS_S2BATCH" "$(data_for xylanase_abs4_batch)"
+  else
+    echo "  ablation/xylanase_abs4_batch: SKIPPED, set LAWLESS_S2BATCH (patches/lawless-0.1.8-s2batch.patch)"
+  fi
   # e3: the base run's scaled observations, each given back its input sigma (on the same scale),
   # then merged with no rejection and no error model (decks/ablation/*_e3.inp).
   local n base lp
