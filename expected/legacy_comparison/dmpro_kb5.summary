@@ -1,0 +1,60 @@
+Summary data for        Project: LAUE Crystal: XTAL Dataset: DSET
+
+                                           Overall  InnerShell  OuterShell
+Low resolution limit                       13.88     13.88      2.38
+High resolution limit                       2.30      8.90      2.30
+
+Rmerge  (within I+/I-)                     0.153     0.131     0.276
+Rmerge  (all I+ and I-)                    0.153     0.131     0.276
+Rmeas (within I+/I-)                       0.175     0.175     0.310
+Rmeas (all I+ & I-)                        0.175     0.175     0.310
+Rpim (within I+/I-)                        0.080     0.115     0.135
+Rpim (all I+ & I-)                         0.080     0.115     0.135
+Rmerge in top intensity bin                0.098        -         - 
+Total number of observations               61809       207      5687
+Total number unique                        15940       115      1416
+Mean((I)/sd(I))                              5.4       5.5       3.9
+Mn(I) half-set correlation CC(1/2)         0.970     0.827     0.776
+Completeness                                91.7      37.9      83.9
+Multiplicity                                 3.9       1.8       4.0
+Mean(Chi^2)                                 0.75      0.83      0.65
+
+Anomalous completeness                       0.0       0.0       0.0
+Anomalous multiplicity                       0.0       0.0       0.0
+DelAnom correlation between half-sets      0.000     0.000     0.000
+Mid-Slope of Anom Normal Probability       0.000       -         -  
+
+There is no anomalous information in the data
+
+Estimates of resolution limits: overall
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.30A  == maximum resolution
+   from Mn(I/sd) >  1.50:                         limit =  2.30A  == maximum resolution
+   from Mn(I/sd) >  2.00:                         limit =  2.30A  == maximum resolution
+
+Estimates of resolution limits in reciprocal lattice directions:
+  Along    0.86 a* - 0.51 c*   ~= hkl direction    2   0  -1
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.30A  == maximum resolution
+   from Mn(I/sd) >  1.50:                         limit =  2.30A  == maximum resolution
+  Along k axis
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.30A 
+   from Mn(I/sd) >  1.50:                         limit =  2.30A  == maximum resolution
+  Along    0.16 a* + 0.99 c*   ~= hkl direction    1   0   6
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.30A  == maximum resolution
+   from Mn(I/sd) >  1.50:                         limit =  2.30A  == maximum resolution
+
+Anisotropic deltaB (i.e. range of principal components), A^2:  5.03
+
+Average unit cell:    55.20   81.40   88.60   90.00   96.60   90.00
+Space group: I 1 2 1
+Average mosaicity:   0.00
+
+Minimum and maximum SD correction factors: Fulls   0.82  15.48 Partials   0.00   0.00
+
+$$ <!--SUMMARY_END-->
+==============================================================
+
+==== Writing merged data for dataset LAUE/XTAL/DSET to file merged.mtz
+
+Number of reflections written    15940 maximum resolution    2.297
+
+==== Writing unmerged data for dataset LAUE/XTAL/DSET to file merged_unmerged.mtz

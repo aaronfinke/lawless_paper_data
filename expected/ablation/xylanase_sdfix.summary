@@ -1,0 +1,60 @@
+Summary data for        Project: Xylanase Crystal: Xylanase Dataset: laue
+
+                                           Overall  InnerShell  OuterShell
+Low resolution limit                       19.24     19.24      2.05
+High resolution limit                       2.00      8.95      2.00
+
+Rmerge  (within I+/I-)                     0.448     0.051     1.293
+Rmerge  (all I+ and I-)                    0.470     0.044     1.400
+Rmeas (within I+/I-)                       0.547     0.068     1.596
+Rmeas (all I+ & I-)                        0.540     0.057     1.638
+Rpim (within I+/I-)                        0.305     0.044     0.912
+Rpim (all I+ & I-)                         0.253     0.035     0.812
+Rmerge in top intensity bin                0.068        -         - 
+Total number of observations               51656       427      3175
+Total number unique                        13114       157       940
+Mean((I)/sd(I))                             12.6      98.0       2.0
+Mn(I) half-set correlation CC(1/2)         0.882     0.983     0.510
+Completeness                                90.2      79.1      88.5
+Multiplicity                                 3.9       2.7       3.4
+Mean(Chi^2)                                 2.78      2.82      2.73
+
+Anomalous completeness                      68.5      51.9      61.3
+Anomalous multiplicity                       1.6       1.8       1.9
+DelAnom correlation between half-sets     -0.009     0.079     0.007
+Mid-Slope of Anom Normal Probability       3.903       -         -  
+
+WARNING WARNING
+Friedel mates differ by more than their sigmas explain.
+For neutrons this is unlikely to be an anomalous signal. Nuclear
+scattering lengths have no imaginary component except for a few
+isotopes with nuclear resonance near thermal energies (113Cd,
+157Gd, 149Sm, 151Eu, 10B, 6Li, 113In). Unless one of those is
+present, this should be read as a scaling diagnostic., but no anomalous resolution limit could be determined
+
+Estimates of resolution limits: overall
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.00A  == maximum resolution
+   from Mn(I/sd) >  1.50:                         limit =  2.00A  == maximum resolution
+   from Mn(I/sd) >  2.00:                         limit =  2.00A  == maximum resolution
+
+Estimates of resolution limits in reciprocal lattice directions:
+  Along h axis
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.44A 
+   from Mn(I/sd) >  1.50:                         limit =  2.06A 
+  Along k axis
+   Insufficient CC(1/2) data to determine resolution limit
+   from Mn(I/sd) >  1.50:                         limit =  2.17A 
+  Along l axis
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.00A 
+   from Mn(I/sd) >  1.50:                         limit =  2.00A  == maximum resolution
+
+Anisotropic deltaB (i.e. range of principal components), A^2:  4.95
+
+Average unit cell:    49.60   60.00   70.60   90.00   90.00   90.00
+Space group: P 21 21 21
+Average mosaicity:   0.00
+
+Minimum and maximum SD correction factors: Fulls   1.00   1.00 Partials   0.00   0.00
+
+$$ <!--SUMMARY_END-->
+==============================================================

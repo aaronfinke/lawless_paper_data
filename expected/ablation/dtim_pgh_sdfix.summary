@@ -1,0 +1,60 @@
+Summary data for        Project: LADI Crystal: LADI Dataset: LADI
+
+                                           Overall  InnerShell  OuterShell
+Low resolution limit                       30.55     30.55      1.84
+High resolution limit                       1.80      9.00      1.80
+
+Rmerge  (within I+/I-)                     1.640     0.076     6.279
+Rmerge  (all I+ and I-)                    1.657     0.094     6.780
+Rmeas (within I+/I-)                       1.783     0.103     6.683
+Rmeas (all I+ & I-)                        1.736     0.126     7.020
+Rpim (within I+/I-)                        0.663     0.068     2.178
+Rpim (all I+ & I-)                         0.483     0.083     1.704
+Rmerge in top intensity bin                0.197        -         - 
+Total number of observations              208028       426     15752
+Total number unique                        22170       181      1184
+Mean((I)/sd(I))                              5.5      51.2       0.7
+Mn(I) half-set correlation CC(1/2)         0.795     0.884     0.282
+Completeness                                90.3      85.2      81.7
+Multiplicity                                 9.4       2.4      13.3
+Mean(Chi^2)                                 1.83      2.01      1.40
+
+Anomalous completeness                      78.9      53.3      63.5
+Anomalous multiplicity                       4.1       1.4       7.3
+DelAnom correlation between half-sets     -0.014    -0.031     0.036
+Mid-Slope of Anom Normal Probability       1.671       -         -  
+
+WARNING WARNING
+Friedel mates differ by more than their sigmas explain.
+For neutrons this is unlikely to be an anomalous signal. Nuclear
+scattering lengths have no imaginary component except for a few
+isotopes with nuclear resonance near thermal energies (113Cd,
+157Gd, 149Sm, 151Eu, 10B, 6Li, 113In). Unless one of those is
+present, this should be read as a scaling diagnostic., but no anomalous resolution limit could be determined
+
+Estimates of resolution limits: overall
+   from half-dataset correlation CC(1/2) >  0.30: limit =  1.92A 
+   from Mn(I/sd) >  1.50:                         limit =  1.97A 
+   from Mn(I/sd) >  2.00:                         limit =  2.08A 
+
+Estimates of resolution limits in reciprocal lattice directions:
+  Along    0.94 a* - 0.35 c*   ~= hkl direction    3   0  -1
+   from half-dataset correlation CC(1/2) >  0.30: limit =  1.83A 
+   from Mn(I/sd) >  1.50:                         limit =  2.04A 
+  Along k axis
+   from half-dataset correlation CC(1/2) >  0.30: limit =  1.80A 
+   from Mn(I/sd) >  1.50:                         limit =  1.87A 
+  Along    0.36 a* + 0.93 c*   ~= hkl direction    1   0   3
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.78A 
+   from Mn(I/sd) >  1.50:                         limit =  2.75A 
+
+Anisotropic deltaB (i.e. range of principal components), A^2:  6.90
+
+Average unit cell:    98.32   52.68   58.67   90.00  117.86   90.00
+Space group: C 1 2 1
+Average mosaicity:   0.00
+
+Minimum and maximum SD correction factors: Fulls   1.00   1.00 Partials   0.00   0.00
+
+$$ <!--SUMMARY_END-->
+==============================================================

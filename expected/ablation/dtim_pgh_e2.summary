@@ -1,0 +1,60 @@
+Summary data for        Project: LADI Crystal: LADI Dataset: LADI
+
+                                           Overall  InnerShell  OuterShell
+Low resolution limit                       30.55     30.55      1.84
+High resolution limit                       1.80      9.00      1.80
+
+Rmerge  (within I+/I-)                     1.469     0.093     6.685
+Rmerge  (all I+ and I-)                    1.502     0.108     7.287
+Rmeas (within I+/I-)                       1.599     0.122     7.105
+Rmeas (all I+ & I-)                        1.573     0.139     7.542
+Rpim (within I+/I-)                        0.601     0.078     2.294
+Rpim (all I+ & I-)                         0.441     0.085     1.816
+Rmerge in top intensity bin                0.211        -         - 
+Total number of observations              214700       509     15930
+Total number unique                        22213       185      1186
+Mean((I)/sd(I))                              3.7      23.6       0.4
+Mn(I) half-set correlation CC(1/2)         0.822     0.832     0.105
+Completeness                                90.4      87.0      81.8
+Multiplicity                                 9.7       2.8      13.4
+Mean(Chi^2)                                 1.04      2.04      0.62
+
+Anomalous completeness                      80.0      58.1      63.8
+Anomalous multiplicity                       4.3       1.7       7.3
+DelAnom correlation between half-sets     -0.006     0.267    -0.026
+Mid-Slope of Anom Normal Probability       1.007       -         -  
+
+Anomalous flag switched OFF in input, anomalous signal is weak
+
+Estimates of resolution limits: overall
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.01A 
+   from Mn(I/sd) >  1.50:                         limit =  2.14A 
+   from Mn(I/sd) >  2.00:                         limit =  2.31A 
+
+Estimates of resolution limits in reciprocal lattice directions:
+  Along    0.94 a* - 0.33 c*   ~= hkl direction    3   0  -1
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.01A 
+   from Mn(I/sd) >  1.50:                         limit =  2.25A 
+  Along k axis
+   from half-dataset correlation CC(1/2) >  0.30: limit =  1.80A  == maximum resolution
+   from Mn(I/sd) >  1.50:                         limit =  1.96A 
+  Along    0.25 a* + 0.97 c*   ~= hkl direction    1   0   4
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.78A 
+   from Mn(I/sd) >  1.50:                         limit =  2.86A 
+
+Anisotropic deltaB (i.e. range of principal components), A^2:  5.44
+
+Average unit cell:    98.32   52.68   58.67   90.00  117.86   90.00
+Space group: C 1 2 1
+Average mosaicity:   0.00
+
+Minimum and maximum SD correction factors: Fulls   1.57  17.20 Partials   0.00   0.00
+
+$$ <!--SUMMARY_END-->
+==============================================================
+
+==== Writing merged data for dataset LADI/LADI/LADI to file merged.mtz
+
+Number of reflections written    22213 maximum resolution    1.800
+
+==== Writing unmerged data for dataset LADI/LADI/LADI to file merged_unmerged.mtz

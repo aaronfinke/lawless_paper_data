@@ -1,0 +1,60 @@
+Summary data for        Project: XDSproject Crystal: XDScrystal Dataset: XDSdataset
+
+                                           Overall  InnerShell  OuterShell
+Low resolution limit                       45.84     45.84      1.48
+High resolution limit                       1.45      7.81      1.45
+
+Rmerge  (within I+/I-)                     0.039     0.038     0.147
+Rmerge  (all I+ and I-)                    0.039     0.039     0.155
+Rmeas (within I+/I-)                       0.041     0.040     0.191
+Rmeas (all I+ & I-)                        0.040     0.040     0.189
+Rpim (within I+/I-)                        0.011     0.012     0.120
+Rpim (all I+ & I-)                         0.008     0.009     0.104
+Rmerge in top intensity bin                0.030        -         - 
+Total number of observations              911096      6297      2833
+Total number unique                        43278       380      1151
+Mean((I)/sd(I))                             50.2      82.3       4.5
+Mn(I) half-set correlation CC(1/2)         1.000     0.999     0.962
+Completeness                                93.8      98.4      50.3
+Multiplicity                                21.1      16.6       2.5
+Mean(Chi^2)                                 0.94      1.42      0.66
+
+Anomalous completeness                      91.0      97.8      24.4
+Anomalous multiplicity                      10.9      12.1       1.6
+DelAnom correlation between half-sets     -0.062     0.197     0.006
+Mid-Slope of Anom Normal Probability       0.903       -         -  
+
+The anomalous signal appears to be weak so anomalous flag was left OFF
+
+Estimates of resolution limits: overall
+   from half-dataset correlation CC(1/2) >  0.30: limit =  1.45A  == maximum resolution
+   from Mn(I/sd) >  1.50:                         limit =  1.45A  == maximum resolution
+   from Mn(I/sd) >  2.00:                         limit =  1.45A  == maximum resolution
+
+Estimates of resolution limits in reciprocal lattice directions:
+  Along h k plane
+   from half-dataset correlation CC(1/2) >  0.30: limit =  1.45A  == maximum resolution
+   from Mn(I/sd) >  1.50:                         limit =  1.45A  == maximum resolution
+  Along l axis
+   from half-dataset correlation CC(1/2) >  0.30: limit =  1.45A 
+   from Mn(I/sd) >  1.50:                         limit =  1.55A 
+
+Anisotropic deltaB (i.e. range of principal components), A^2:  3.95
+
+Average unit cell:    57.86   57.86  150.28   90.00   90.00   90.00
+Space group: P 41 21 2
+Average mosaicity:   0.04
+
+Minimum and maximum SD correction factors: Fulls   0.30   2.18 Partials   0.00   0.00
+
+$$ <!--SUMMARY_END-->
+==============================================================
+
+==== Writing merged data for dataset XDSproject/XDScrystal/XDSdataset to file merged.mtz
+
+Number of reflections written    43278 maximum resolution    1.451
+
+$TEXT:Reference: $$ Please cite $$
+P.R.Evans and G.N.Murshudov, 'How good are my data and what is the resolution?' Acta Cryst. D69, 1204-1214  (2013).
+<a href="http://journals.iucr.org/d/issues/2013/07/00/ba5190/index.html">
+<b>PDF</b></a>

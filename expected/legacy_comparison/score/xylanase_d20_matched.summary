@@ -1,0 +1,60 @@
+Summary data for        Project: Xylanase Crystal: Xylanase Dataset: laue
+
+                                           Overall  InnerShell  OuterShell
+Low resolution limit                       17.94     17.94      2.05
+High resolution limit                       2.00      8.95      2.00
+
+Rmerge  (within I+/I-)                     0.540     0.188     1.625
+Rmerge  (all I+ and I-)                    0.585     0.200     1.779
+Rmeas (within I+/I-)                       0.636     0.215     1.973
+Rmeas (all I+ & I-)                        0.646     0.216     2.008
+Rpim (within I+/I-)                        0.326     0.100     1.087
+Rpim (all I+ & I-)                         0.262     0.079     0.897
+Rmerge in top intensity bin                0.195        -         - 
+Total number of observations               68445      1138      3542
+Total number unique                        12100       173       782
+Mean((I)/sd(I))                              2.8       7.7       1.0
+Mn(I) half-set correlation CC(1/2)         0.806     0.942    -0.029
+Completeness                                83.7      88.3      74.2
+Multiplicity                                 5.7       6.6       4.5
+Mean(Chi^2)                                 0.95      1.25      0.96
+
+Anomalous completeness                      74.3      89.8      61.0
+Anomalous multiplicity                       2.5       3.9       2.3
+DelAnom correlation between half-sets      0.021     0.085     0.062
+Mid-Slope of Anom Normal Probability       0.987       -         -  
+
+Anomalous flag switched OFF in input, anomalous signal is weak
+
+Estimates of resolution limits: overall
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.49A 
+   from Mn(I/sd) >  1.50:                         limit =  2.40A 
+   from Mn(I/sd) >  2.00:                         limit =  2.67A 
+
+Estimates of resolution limits in reciprocal lattice directions:
+  Along h axis
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.85A 
+   from Mn(I/sd) >  1.50:                         limit =  2.72A 
+  Along k axis
+   Insufficient CC(1/2) data to determine resolution limit
+   from Mn(I/sd) >  1.50:                         limit =  2.35A 
+  Along l axis
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.52A 
+   from Mn(I/sd) >  1.50:                         limit =  2.15A 
+
+Anisotropic deltaB (i.e. range of principal components), A^2:  8.98
+
+Average unit cell:    49.60   60.00   70.60   90.00   90.00   90.00
+Space group: P 21 21 21
+Average mosaicity:   0.00
+
+Minimum and maximum SD correction factors: Fulls   1.00   1.00 Partials   0.00   0.00
+
+$$ <!--SUMMARY_END-->
+==============================================================
+
+==== Writing merged data for dataset Xylanase/Xylanase/laue to file merged.mtz
+
+Number of reflections written    12100 maximum resolution    2.000
+
+$TEXT:Reference: $$ Please cite $$

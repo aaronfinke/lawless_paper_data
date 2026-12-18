@@ -1,0 +1,60 @@
+Summary data for        Project: combined Crystal: combined Dataset: combined
+
+                                           Overall  InnerShell  OuterShell
+Low resolution limit                       25.56     25.56      2.05
+High resolution limit                       2.00      8.94      2.00
+
+Rmerge  (within I+/I-)                     0.330     0.122     0.840
+Rmerge  (all I+ and I-)                    0.357     0.129     0.933
+Rmeas (within I+/I-)                       0.391     0.143     1.030
+Rmeas (all I+ & I-)                        0.396     0.143     1.056
+Rpim (within I+/I-)                        0.204     0.072     0.580
+Rpim (all I+ & I-)                         0.163     0.057     0.474
+Rmerge in top intensity bin                0.133        -         - 
+Total number of observations               72408      1065      3946
+Total number unique                        15192       184      1024
+Mean((I)/sd(I))                              3.6       8.3       1.5
+Mn(I) half-set correlation CC(1/2)         0.929     0.977     0.281
+Completeness                                89.9      86.5      83.3
+Multiplicity                                 4.8       5.8       3.9
+Mean(Chi^2)                                 0.87      0.75      0.71
+
+Anomalous completeness                      69.4      75.5      62.3
+Anomalous multiplicity                       2.1       3.3       2.3
+DelAnom correlation between half-sets     -0.004    -0.254     0.067
+Mid-Slope of Anom Normal Probability       0.927       -         -  
+
+Anomalous flag switched OFF in input, anomalous signal is weak
+
+Estimates of resolution limits: overall
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.05A 
+   from Mn(I/sd) >  1.50:                         limit =  2.03A 
+   from Mn(I/sd) >  2.00:                         limit =  2.26A 
+
+Estimates of resolution limits in reciprocal lattice directions:
+  Along    0.56 a* - 0.83 c*   ~= hkl direction    1   0  -1
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.41A 
+   from Mn(I/sd) >  1.50:                         limit =  2.65A 
+  Along k axis
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.31A 
+   from Mn(I/sd) >  1.50:                         limit =  2.00A 
+  Along    0.42 a* + 0.91 c*   ~= hkl direction    1   0   2
+   from half-dataset correlation CC(1/2) >  0.30: limit =  2.00A  == maximum resolution
+   from Mn(I/sd) >  1.50:                         limit =  2.00A  == maximum resolution
+
+Anisotropic deltaB (i.e. range of principal components), A^2:  8.87
+
+Average unit cell:    42.86   41.63   72.90   90.00  104.53   90.00
+Space group: P 1 21 1
+Average mosaicity:   0.00
+
+Minimum and maximum SD correction factors: Fulls   2.69 182.09 Partials   0.00   0.00
+
+$$ <!--SUMMARY_END-->
+==============================================================
+
+==== Writing merged data for dataset combined/combined/combined to file merged.mtz
+
+Number of reflections written    15192 maximum resolution    2.000
+
+==== Writing unmerged data for dataset combined/combined/combined to file merged_unmerged.mtz
