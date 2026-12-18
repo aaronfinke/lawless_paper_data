@@ -107,7 +107,7 @@ identical to 0.1.7. The three secondary-beam ablation runs were made with 0.1.8 
 
 With *lawless* 0.1.8 (release tag `v0.1.8`, built from source on macOS) and CCP4 9 *aimless*,
 `./reproduce.sh all` ran all 48 runs: the 42 whose input is included, and the DHFR, HEWL and
-thaumatin runs (6) from the original files. The three secondary-beam runs, added in v1.1, were
+thaumatin runs (6) from the original files. The three secondary-beam runs, added in v1.2, were
 checked the same way (`./reproduce.sh ablation compare`: all 23 ablation runs agree), and their
 merged intensities are identical to the runs reported in the paper. `./reproduce.sh compare` agreed with the published
 values for every one of them: observations, unique reflections, completeness, multiplicity,
