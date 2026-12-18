@@ -1,5 +1,7 @@
 # lawless: data and scripts to reproduce the manuscript runs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25378727.svg)](https://doi.org/10.5281/zenodo.25378727)
+
 Input data, *lawless* instruction decks and scripts for every *lawless* run reported in
 
 > A. Finke, "*lawless*: wavelength normalization, scaling and merging of Laue data",
@@ -100,6 +102,9 @@ values for every one of them: observations, unique reflections, completeness, mu
 xylanase Table 1, xylanase ablation e3, CA–thio Chebyshev) are bit-identical.
 
 ## Licence and use
+
+Archived on Zenodo: <https://doi.org/10.5281/zenodo.25378727> (all versions; v1.0 is
+<https://doi.org/10.5281/zenodo.25378728>).
 
 Released under the BSD 3-Clause licence (`LICENSE`), the same as *lawless*.
 
