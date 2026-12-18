@@ -1,0 +1,43 @@
+{
+  "title": "lawless: data and scripts to reproduce the manuscript runs",
+  "upload_type": "dataset",
+  "description": "<p>Input data, <em>lawless</em> instruction decks and scripts for every <em>lawless</em> run reported in A. Finke, \"<em>lawless</em>: wavelength normalization, scaling and merging of Laue data\", <em>J. Appl. Cryst.</em> (submitted, manuscript ei5157).</p><p>Contents: unmerged, unscaled input MTZ files for the neutron Laue data sets (hCAII–thiophene, xylanase, dTIM–2PG, dTIM–PGH, dMPro–KB5) with SHA256 checksums; reflection lists of the established processing used to form matched-completeness subsets; <em>lawless</em> decks for each study (Table 1 merging statistics, GPR vs Chebyshev normalization, comparison with established processing, ablation, thaumatin regression test); expected summary statistics; and <code>reproduce.sh</code> with helper scripts. See README.md for the source of each data set and how to run the studies.</p><p>The neutron data were provided by the groups named in README.md for this comparison. Please cite the original publications before using them for anything else.</p>",
+  "creators": [
+    {
+      "name": "Finke, Aaron D.",
+      "affiliation": "European Spallation Source ERIC",
+      "orcid": "0000-0002-6842-1122"
+    }
+  ],
+  "license": "bsd-3-clause",
+  "access_right": "open",
+  "keywords": [
+    "crystallography",
+    "Laue diffraction",
+    "neutron crystallography",
+    "scaling",
+    "merging",
+    "wavelength normalization",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.48550/arXiv.2611.28131",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "10.5281/zenodo.23929955",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/aaronfinke/lawless",
+      "relation": "references",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

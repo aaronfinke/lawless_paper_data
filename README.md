@@ -101,5 +101,7 @@ xylanase Table 1, xylanase ablation e3, CA–thio Chebyshev) are bit-identical.
 
 ## Licence and use
 
+Released under the BSD 3-Clause licence (`LICENSE`), the same as *lawless*.
+
 The neutron data were provided by the groups named above for this comparison. Please cite the
 original publications (and, for CA–thio, contact S. Z. Fisher) before using them for anything else.
